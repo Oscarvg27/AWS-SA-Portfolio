@@ -5,5 +5,10 @@
     },
   "remoteEnv": {
     "AWS_CLI_AUTO_PROMPT": "on-partial"
+  },
+  "postStartCommand": {
+    "TERRAFORM_INSTALL": "bash bin/terraform_cli_insatll.sh",
+    "POWERSHELL_INSTALL": "bash bin/powersell_cli_install.sh",
+    "AWS_CLI_INSTALL": "bash bin/aws_cli_install.sh"
   }
 }
