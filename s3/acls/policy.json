@@ -1,0 +1,16 @@
+{
+  "Grants": [
+    {
+      "Grantee": {
+        "DisplayName": "vgoscar",
+        "ID": "6d728babb30b7c62ffa5402e65e6daa3e689483fcb7939da8c71f800d3432682",
+        "Type": "CanonicalUser"
+      },
+      "Permission": "FULL_CONTROL"
+    }
+  ],
+  "Owner": {
+    "DisplayName": "vgoscar",
+    "ID": "string"
+  }
+}
